@@ -1,0 +1,14 @@
+load --os $HOME/myexpos/stage_16/stage_16_2/os_startup.xsm
+load --init $HOME/myexpos/stage_16/stage_16_2/init.xsm
+load --exhandler $HOME/myexpos/stage_16/stage_16_2/exception.xsm
+load --int=10 $HOME/myexpos/stage_16/stage_16_2/exit.xsm
+load --int=timer $HOME/myexpos/stage_16/stage_16_2/timer.xsm
+load --int=console $HOME/myexpos/stage_16/stage_16_2/console.xsm
+load --int=6 $HOME/myexpos/stage_16/stage_16_2/read.xsm
+load --int=7 $HOME/myexpos/stage_16/stage_16_2/write.xsm
+load --idle $HOME/myexpos/stage_16/stage_16_2/idle.xsm
+load --module 0 $HOME/myexpos/stage_16/stage_16_2/mod_0.xsm
+load --module 4 $HOME/myexpos/stage_16/stage_16_2/mod_4.xsm
+load --module 5 $HOME/myexpos/stage_16/stage_16_2/mod_5.xsm
+load --module 7 $HOME/myexpos/stage_16/stage_16_2/mod_7.xsm
+load --library $HOME/myexpos/expl/library.lib
